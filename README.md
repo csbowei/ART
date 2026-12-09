@@ -286,9 +286,9 @@ If you find our work or code useful for your research, please cite:
 @inproceedings{wei2026art,
   title={Anchoring on Reality: Breaking the Pseudo-target Ceiling in Makeup Transfer},
   author={Wei, Bo and Lin, Xianhui and Dong, Yi and Li, Zhongzhong and Li, Zonghui and Wang, Zirui and Yang, Jiachen and Liu, Xing and Gu, Hong and Li, Xiaoming and Zuo, Wangmeng},
-  booktitle={Computer Vision -- ECCV 2026},
+  booktitle={European Conference on Computer Vision},
   pages={243--261},
   year={2026},
-  publisher={Springer Nature Switzerland}
+  organization={Springer}
 }
 ```
