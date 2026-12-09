@@ -83,6 +83,7 @@ ART is a two-stage framework that shifts supervision from the synthetic pseudo-t
 
 
 **Updates：**
+- **`2026/12/08`**: 🔥 Our new work [RnV](https://csbowei.github.io/RnV/) is released! It transfers makeup in **one step (0.63 s at 512×512)**, with **three adjustable strengths** from full glam to a natural look.
 - **`2026/07/09`**: We launched the [Hugging Face Space demo](https://huggingface.co/spaces/csbowei/ART-Makeup-Transfer). Try ART online!
 - **`2026/07/09`**: We released an interactive Gradio app and added more example images.
 - **`2026/07/07`**: We released the MF2K dataset.
@@ -282,10 +283,12 @@ We are also grateful to previous makeup transfer works and datasets, including [
 If you find our work or code useful for your research, please cite:
 
 ```bibtex
-@article{wei2026art,
-  title={Anchoring on Reality: Breaking the Pseudo-Target Ceiling in Makeup Transfer},
+@inproceedings{wei2026art,
+  title={Anchoring on Reality: Breaking the Pseudo-target Ceiling in Makeup Transfer},
   author={Wei, Bo and Lin, Xianhui and Dong, Yi and Li, Zhongzhong and Li, Zonghui and Wang, Zirui and Yang, Jiachen and Liu, Xing and Gu, Hong and Li, Xiaoming and Zuo, Wangmeng},
-  journal={arXiv preprint arXiv:2606.31089},
-  year={2026}
+  booktitle={Computer Vision -- ECCV 2026},
+  pages={243--261},
+  year={2026},
+  publisher={Springer Nature Switzerland}
 }
 ```
